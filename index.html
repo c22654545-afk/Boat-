@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Hosting | Premium</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary: #5865F2; --bg: #0f172a; --card: #1e293b; --text: #f8fafc; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+        nav { background: var(--card); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); }
+        .hero { padding: 100px 5%; text-align: center; background: linear-gradient(180deg, var(--card) 0%, var(--bg) 100%); }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .hero p { color: #94a3b8; font-size: 1.2rem; max-width: 600px; margin: 0 auto 2rem; }
+        .section { padding: 80px 10%; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .feature-card { background: var(--card); padding: 2rem; border-radius: 16px; text-align: center; }
+        .feature-card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 1rem; }
+        .bot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+        .bot-card { background: var(--card); padding: 1.5rem; border-radius: 12px; display: flex; align-items: center; gap: 1rem; }
+        .bot-avatar { width: 60px; height: 60px; border-radius: 50%; border: 2px solid var(--primary); }
+        footer { background: var(--card); padding: 3rem 10%; text-align: center; }
+        .links a { color: var(--primary); text-decoration: none; margin: 0 15px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo"><i class="fas fa-bolt"></i> Cloud Hosting</div>
+        <div class="links"><a href="/">Home</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div>
+    </nav>
+    <div class="hero">
+        <h1>Powerful Bot Hosting</h1>
+        <p>Reliable, 24/7, and free hosting for your Discord bots with a simple DM interface.</p>
+    </div>
+    <div class="section">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="features">
+            <div class="feature-card"><i class="fas fa-clock"></i><h3>24/7 Online</h3><p>Your bots never sleep. We ensure maximum uptime for all hosted instances.</p></div>
+            <div class="feature-card"><i class="fas fa-shield-alt"></i><h3>Secure</h3><p>Your tokens are handled with extreme care and automatically deleted from DMs.</p></div>
+            <div class="feature-card"><i class="fas fa-terminal"></i><h3>Easy Setup</h3><p>No coding required. Just DM your token and configure through buttons.</p></div>
+        </div>
+    </div>
+    <div class="section">
+        <h2 class="section-title">Online Bots</h2>
+        <div id="bot-grid" class="bot-grid"></div>
+    </div>
+    <footer>
+        <p>&copy; 2026 Cloud Hosting Premium. Built for developers.</p>
+        <div class="links"><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+  </html>
